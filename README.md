@@ -20,7 +20,7 @@ Wer es nachbaut, bekommt ein Experiment, kein geprüftes Messgerät. Genauigkeit
 
 Das RLC-Meter läuft im Browser eines Smartphones oder Notebooks und misst über den Headset-Anschluss: Die zwei Kopfhörerausgänge speisen eine kleine passive Messbrücke, der eine Mikrofoneingang misst. Ein Stereo-Eingang ist nicht nötig.
 
-**App öffnen:** <https://rccw.codeberg.page/rlc-meter/rlc-meter.html>
+**App öffnen:** <https://oe6zng.github.io/rlc-meter/rlc-meter.html>
 
 Stand: App Rev AB.
 
