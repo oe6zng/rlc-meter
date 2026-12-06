@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smartphone RLC Meter – LCR meter in the browser, four parts on the headset jack</title>
+<meta name="description" content="Open-source RLC/LCR meter that runs in the browser of a smartphone or notebook. Two headphone outputs drive a passive bridge of four parts, the single microphone input measures. Smartphone-RLC-Meter: Widerstand, Kapazität und Induktivität über den Headset-Anschluss messen.">
+<meta name="keywords" content="RLC meter, LCR meter, impedance, smartphone, headset jack, sound card, Web Audio, PWA, amateur radio, RLC-Meter, Impedanzmessung, Soundkarte">
+<link rel="canonical" href="https://rccw.codeberg.page/rlc-meter/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Smartphone RLC Meter">
+<meta property="og:description" content="An LCR meter from four parts on the headset jack, running in the browser.">
+<meta property="og:url" content="https://rccw.codeberg.page/rlc-meter/">
+<meta property="og:image" content="https://rccw.codeberg.page/rlc-meter/bilder/rlc-meter.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#10151b">
+<link rel="icon" href="icon-192.png">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#10151b;color:#e6edf3;font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:20px 18px 48px}
+h1{font-size:1.9rem;line-height:1.2;margin:.4em 0 .2em;text-wrap:balance}
+h2{font-size:1.15rem;margin:1.8em 0 .4em;color:#9fb3c8;font-weight:600}
+p{margin:.6em 0}
+.lead{font-size:1.1rem;color:#c9d6e2}
+.warn{border:2px solid #f0b429;border-radius:10px;padding:12px 14px;margin:18px 0;background:#2a2210;color:#ffe9b0}
+.warn strong{display:block;font-size:1.05rem}
+img.hero{display:block;width:100%;height:auto;border-radius:12px;margin:18px 0;background:#1a222c}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+a.btn{display:inline-block;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:600;background:#2f81f7;color:#fff}
+a.btn.sec{background:transparent;color:#e6edf3;border:1px solid #3b4958}
+a{color:#79b8ff}
+a:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
+pre{background:#0b0f14;border:1px solid #26313d;border-radius:10px;padding:12px;overflow-x:auto;font:13px/1.4 ui-monospace,Consolas,monospace}
+ul{padding-left:1.2em;margin:.5em 0}
+li{margin:.25em 0}
+hr{border:0;border-top:1px solid #26313d;margin:2.2em 0}
+footer{color:#8b9bab;font-size:.9rem;margin-top:2.5em}
+</style>
+</head>
+<body>
+<main>
+<h1>Smartphone RLC Meter</h1>
+<p class="lead">An LCR meter that runs in the browser. Four parts on the headset jack measure resistance, capacitance and inductance.</p>
+
+<div class="warn"><strong>⚠ Never measure components that are under voltage. Discharge capacitors first.</strong>
+The bridge has no protection: any external voltage goes straight into your phone or notebook.</div>
+
+<img class="hero" src="bilder/rlc-meter.jpg" alt="Measuring bridge on the headset connector of a smartphone, the app shows the reading" onerror="this.remove()">
+
+<div class="btns">
+<a class="btn" href="rlc-meter.html">Open the app</a>
+<a class="btn sec" href="https://codeberg.org/rccw/rlc-meter">Source and build notes on Codeberg</a>
+</div>
+
+<h2>Not a finished product</h2>
+<p>This is an example of what is possible today: with limited know-how, with AI as a tool and with the technology inside every current smartphone, the simplest means give an astonishing result. You get an experiment, not a verified instrument. There are no accuracy figures yet.</p>
+
+<h2>How it works</h2>
+<pre>L (tip)     ── Rref ────┐
+                        N ── C1 ── R1 ──┬── MIC (sleeve)
+R (ring 1)  ── DUT ─────┘               R2
+                                        │
+GND (ring 2) ───────────────────────────┘</pre>
+<p>The same tone is played alternately on the left and on the right headphone output. The silent output forms the return path. The one microphone input sees the two voltages one after the other, and their complex ratio gives the impedance: Z = Rref · U1 / U2. Gain, frequency response and latency cancel. No stereo input is needed.</p>
+
+<h2>What you need</h2>
+<ul>
+<li>Android smartphone or notebook with a current Chrome</li>
+<li>3.5 mm headset jack (CTIA) or a USB-C adapter with microphone input</li>
+<li>Rref 105 Ω, C1 1 µF, R1 47 kΩ, R2 5.1 kΩ</li>
+</ul>
+<p>The app works offline once it has been opened and can be installed to the home screen. Its user interface is in German.</p>
+
+<hr>
+
+<h2 lang="de">Auf Deutsch</h2>
+<div lang="de">
+<p>Ein RLC-Meter, das im Browser eines Smartphones oder Notebooks läuft. Die zwei Kopfhörerausgänge speisen eine passive Messbrücke aus vier Bauteilen, der eine Mikrofoneingang misst.</p>
+<p><strong>Niemals an Bauteilen unter Spannung messen, Kondensatoren vorher entladen.</strong></p>
+<p>Kein fertiges Produkt, sondern ein Beispiel dafür, was mit begrenztem Knowhow, KI und aktueller Smartphone-Technik mit einfachsten Mitteln möglich ist.</p>
+<p><a href="rlc-meter.html">App öffnen</a> · <a href="https://codeberg.org/rccw/rlc-meter">Beschreibung und Bauunterlagen auf Codeberg</a></p>
+</div>
+
+<footer>Smartphone-RLC-Meter · <a href="https://codeberg.org/rccw/rlc-meter">codeberg.org/rccw/rlc-meter</a></footer>
+</main>
+</body>
+</html>

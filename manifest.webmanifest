@@ -1,0 +1,32 @@
+{
+ "name": "Smartphone-RLC-Meter",
+ "short_name": "RLC-Meter",
+ "description": "Misst R, L und C über den Headset-Anschluss.",
+ "lang": "de",
+ "start_url": "rlc-meter.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#10151b",
+ "theme_color": "#10151b",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
